@@ -43,8 +43,8 @@
         max-width: 350px;
     }
     .mana{
-       display: flex;
-       flex-direction: column;
+    display: flex;
+    flex-direction: column;
     }
     .man{
         flex-wrap: wrap;
@@ -68,7 +68,8 @@
 }
 @media (max-width:790px) {
   .qilib{
-    display: none;
+    display: flex;
+    flex-direction: column;
   }
     .man{
         display: flex;
@@ -313,4 +314,19 @@
     border: none;
     background-color: rgb(79, 77, 77);
     cursor: pointer;
+}
+.JAHON{
+  background-color: #fff;
+}
+.shoh{
+  background-color:transparent;
+}
+@media (max-width:660px) {
+  .tuvtut{
+    flex-wrap: wrap;
+  }
+  .links{
+    display: flex;
+    flex-direction: column;
+  }
 }
